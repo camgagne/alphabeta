@@ -1,0 +1,7 @@
+My final project idea is a learning/study tool to help students visualize an alpha-beta pruning tree.
+I had difficulty visualizing how branches would be pruned and ran into problems where I would 
+make mistakes and didn't know where, based on the specific tree I was working with. My tool would 
+allow users to create their own tree by setting depth, maximiser/minimisers, and leaf values. 
+Users can then run an animation to show which values are visited, or choose to step through 
+the animation and backtrack if needed.  Along with showing which nodes are visited, the 
+alpha/beta window for each node will be shown.

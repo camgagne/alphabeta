@@ -1,0 +1,62 @@
+body {
+  font-family: Arial;
+  margin: 20px;
+  background: white;
+  color: black;
+}
+
+h1 {
+  font-size: 22px;
+}
+
+input {
+  width: 50px;
+}
+
+#tree {
+  border: 1px solid black;
+  padding: 10px;
+  overflow: auto;
+}
+
+.node {
+  cursor: pointer;
+}
+
+.node circle,
+.node rect {
+  stroke: black;
+  stroke-width: 1.5;
+}
+
+.node.max circle {
+  fill: black;
+}
+
+.node.min circle,
+.node.leaf rect {
+  fill: white;
+}
+
+.node.leaf.visited rect {
+  fill: yellow;
+}
+
+.node text {
+  font-size: 12px;
+  pointer-events: none;
+}
+
+.node.max text {
+  fill: white;
+}
+
+.node.min text,
+.node.leaf text {
+  fill: black;
+}
+
+.edge {
+  stroke: black;
+  stroke-width: 1.5;
+}
